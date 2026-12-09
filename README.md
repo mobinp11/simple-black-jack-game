@@ -60,7 +60,7 @@ numpy>=2.0
 Clone the repo:
 
 ```bash
-git clone https://github.com/<your-username>/blackjack.git
+git clone https://github.com/mobinp11/simple-black-jack-game.git
 cd blackjack
 ```
 
