@@ -61,7 +61,6 @@ Clone the repo:
 
 ```bash
 git clone https://github.com/mobinp11/simple-black-jack-game.git
-cd blackjack
 ```
 
 Run the game:
